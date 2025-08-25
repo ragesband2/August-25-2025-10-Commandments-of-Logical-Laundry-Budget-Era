@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Commandments of Logical Laundry Budget Era</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .content {
+            padding: 30px;
+        }
+        
+        .table-container {
+            overflow-x: auto;
+            margin-bottom: 30px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+        
+        th {
+            background-color: #6c63ff;
+            color: white;
+            font-weight: bold;
+        }
+        
+        tr:hover {
+            background-color: #f9f9f9;
+        }
+        
+        .command-btn {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            line-height: 40px;
+            text-align: center;
+            background-color: #6c63ff;
+            color: white;
+            border-radius: 50%;
+            cursor: pointer;
+            margin-right: 10px;
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+        
+        .command-btn:hover {
+            background-color: #5751d9;
+            transform: scale(1.1);
+        }
+        
+        .summary {
+            background-color: #f8f9fa;
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        
+        .summary h2 {
+            color: #333;
+            margin-top: 0;
+        }
+        
+        .clickable-text {
+            cursor: pointer;
+            color: #6c63ff;
+            font-weight: bold;
+            text-decoration: underline;
+            transition: color 0.3s ease;
+        }
+        
+        .clickable-text:hover {
+            color: #5751d9;
+        }
+        
+        .clothing-item {
+            display: inline-block;
+            padding: 5px 10px;
+            margin: 3px;
+            border-radius: 15px;
+            font-size: 0.85em;
+            background-color: #e9ecef;
+        }
+        
+        .green-flag { background-color: #28a745; color: white; }
+        .yellow-flag { background-color: #ffc107; color: black; }
+        .red-flag { background-color: #dc3545; color: white; }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            th, td {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>10 Commandments of Logical Laundry Budget Era</h1>
+        </div>
+        
+        <div class="content">
+            <div class="table-container">
+                <table id="laundryTable">
+                    <thead>
+                        <tr>
+                            <th>Day</th>
+                            <th>Commandment</th>
+                            <th>Action Items</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Wednesday</strong></td>
+                            <td>Leave only laundry basket outside closet. All green flags must be locked inside.</td>
+                            <td>
+                                <span class="clothing-item green-flag">Green Flags</span>
+                                <span class="clothing-item yellow-flag">Yellow Flags</span>
+                                <span class="clothing-item red-flag">Red Flags</span>
+                            </td>
+                            <td><button class="command-btn" onclick="playVoice('1')">1</button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Thursday</strong></td>
+                            <td>Continue securing all green flags within locked closet. No exceptions allowed.</td>
+                            <td>
+                                <span class="clothing-item green-flag">Green Flags</span>
+                                <span class="clothing-item yellow-flag">Yellow Flags</span>
+                                <span class="clothing-item red-flag">Red Flags</span>
+                            </td>
+                            <td><button class="command-btn" onclick="playVoice('2')">2</button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Friday</strong></td>
+                            <td>Maintain strict security protocol. Third-party access strictly prohibited.</td>
+                            <td>
+                                <span class="clothing-item green-flag">Green Flags</span>
+                                <span class="clothing-item yellow-flag">Yellow Flags</span>
+                                <span class="clothing-item red-flag">Red Flags</span>
+                            </td>
+                            <td><button class="command-btn" onclick="playVoice('3')">3</button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Saturday (Week 1)</strong></td>
+                            <td>Leave dirty clothes in basket AND inside closet (sheets, towels, socks, etc.). Do not lock.</td>
+                            <td>
+                                <span class="clothing-item red-flag">Dirty Clothes</span>
+                                <span class="clothing-item yellow-flag">Bed Sheets</span>
+                                <span class="clothing-item yellow-flag">Towels</span>
+                                <span class="clothing-item yellow-flag">Socks</span>
+                                <span class="clothing-item yellow-flag">T-Shirts</span>
+                                <span class="clothing-item yellow-flag">Shorts</span>
+                                <span class="clothing-item yellow-flag">Jogging Pants</span>
+                                <span class="clothing-item yellow-flag">Pajamas</span>
+                                <span class="clothing-item yellow-flag">Briefs</span>
+                                <span class="clothing-item yellow-flag">Polos</span>
+                                <span class="clothing-item yellow-flag">Sandos</span>
+                                <span class="clothing-item yellow-flag">Backpack</span>
+                                <span class="clothing-item yellow-flag">Handkerchiefs</span>
+                                <span class="clothing-item yellow-flag">Pillowcases</span>
+                            </td>
+                            <td><button class="command-btn" onclick="playVoice('4')">4</button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Saturday (Week 2)</strong></td>
+                            <td>Retrieve ALL items from closet and bring home for washing.</td>
+                            <td>
+                                <span class="clothing-item green-flag">All Clothing Items</span>
+                                <span class="clothing-item yellow-flag">Storage Items</span>
+                            </td>
+                            <td><button class="command-btn" onclick="playVoice('5')">5</button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Wednesday (Next Week)</strong></td>
+                            <td>Bring washed items back to dorm. Hang on hangers with clips immediately.</td>
+                            <td>
+                                <span class="clothing-item green-flag">Clean Clothes</span>
+                                <span class="clothing-item yellow-flag">Hangers</span>
+                                <span class="clothing-item yellow-flag">Clips</span>
+                            </td>
+                            <td><button class="command-btn" onclick="playVoice('6')">6</button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Thursday (Next Week)</strong></td>
+                            <td>Inspect all hung items for proper drying and storage conditions.</td>
+                            <td>
+                                <span class="clothing-item green-flag">Hung Items</span>
+                                <span class="clothing-item yellow-flag">Drying Racks</span>
+                                <span class="clothing-item red-flag">Wet Spots</span>
+                            </td>
+                            <td><button class="command-btn" onclick="playVoice('7')">7</button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Friday (Next Week)</strong></td>
+                            <td>Never mix colored and white items during washing cycles.</td>
+                            <td>
+                                <span class="clothing-item green-flag">White Items</span>
+                                <span class="clothing-item yellow-flag">Colored Items</span>
+                                <span class="clothing-item red-flag">Mixed Loads</span>
+                            </td>
+                            <td><button class="command-btn" onclick="playVoice('8')">8</button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Saturday (Next Week)</strong></td>
+                            <td>Always use appropriate detergent amounts to avoid residue buildup.</td>
+                            <td>
+                                <span class="clothing-item green-flag">Detergent</span>
+                                <span class="clothing-item yellow-flag">Fabric Softener</span>
+                                <span class="clothing-item red-flag">Excess Detergent</span>
+                            </td>
+                            <td><button class="command-btn" onclick="playVoice('9')">9</button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Sunday (Maintenance Day)</strong></td>
+                            <td>Regularly maintain laundry equipment to ensure optimal performance.</td>
+                            <td>
+                                <span class="clothing-item green-flag">Washing Machine</span>
+                                <span class="clothing-item yellow-flag">Dryer</span>
+                                <span class="clothing-item red-flag">Lint Filter</span>
+                            </td>
+                            <td><button class="command-btn" onclick="playVoice('10')">10</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="summary">
+                <h2>Laundry Summary & Guidelines</h2>
+                <p>Click on any highlighted word below to hear its explanation:</p>
+                
+                <p>
+                    <span class="clickable-text" onclick="playVoice('green')">Green Flags</span>: 
+                    Clean, approved items that must be secured in locked closet
+                </p>
+                
+                <p>
+                    <span class="clickable-text" onclick="playVoice('yellow')">Yellow Flags</span>: 
+                    Items requiring special handling or attention
+                </p>
+                
+                <p>
+                    <span class="clickable-text" onclick="playVoice('red')">Red Flags</span>: 
+                    Dirty items that must remain accessible during certain periods
+                </p>
+                
+                <h3>Additional Rules:</h3>
+                <ul>
+                    <li>All green flag items MUST be locked in closet at all times except Saturday Week 1</li>
+                    <li>Third-party access to green flags is strictly forbidden</li>
+                    <li>On retrieval days, all items must be accounted for</li>
+                    <li>Hanging protocol must be followed immediately upon return</li>
+                    <li>Never overload washing machine to prevent damage</li>
+                    <li>Clean lint filter after every dryer cycle</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Text-to-Speech function
+        function playVoice(commandOrTerm) {
+            const messages = {
+                '1': "Commandment One: Leave only laundry basket outside closet. All green flags must be locked inside.",
+                '2': "Commandment Two: Continue securing all green flags within locked closet. No exceptions allowed.",
+                '3': "Commandment Three: Maintain strict security protocol. Third-party access strictly prohibited.",
+                '4': "Commandment Four: Leave dirty clothes in basket AND inside closet. Sheets, towels, socks, and all other garments remain unsecured.",
+                '5': "Commandment Five: Retrieve ALL items from closet and bring home for thorough washing.",
+                '6': "Commandment Six: Bring washed items back to dorm. Hang on hangers with clips immediately upon arrival.",
+                '7': "Commandment Seven: Inspect all hung items for proper drying and storage conditions.",
+                '8': "Commandment Eight: Never mix colored and white items during washing cycles.",
+                '9': "Commandment Nine: Always use appropriate detergent amounts to avoid residue buildup.",
+                '10': "Commandment Ten: Regularly maintain laundry equipment to ensure optimal performance.",
+                'green': "Green Flags: Clean, approved items that must be secured in locked closet",
+                'yellow': "Yellow Flags: Items requiring special handling or attention",
+                'red': "Red Flags: Dirty items that must remain accessible during certain periods"
+            };
+            
+            if (messages[commandOrTerm]) {
+                // Create speech synthesis utterance
+                const utterance = new SpeechSynthesisUtterance(messages[commandOrTerm]);
+                utterance.rate = 0.9;
+                utterance.pitch = 1;
+                utterance.volume = 1;
+                
+                // Add visual feedback
+                const btn = document.querySelector(`button[onclick="playVoice('${commandOrTerm}')"]`) || 
+                           event.target;
+                
+                if (btn && btn.classList.contains('command-btn')) {
+                    btn.style.backgroundColor = '#28a745';
+                    btn.textContent = '✓';
+                    
+                    setTimeout(() => {
+                        btn.style.backgroundColor = '#6c63ff';
+                        btn.textContent = commandOrTerm;
+                    }, 1500);
+                }
+                
+                // Speak the message
+                window.speechSynthesis.speak(utterance);
+            }
+        }
+
+        // Initialize speech synthesis
+        if ('speechSynthesis' in window) {
+            console.log('Speech Synthesis API supported');
+        } else {
+            alert('Sorry, your browser does not support text-to-speech functionality.');
+        }
+    </script>
+</body>
+</html>
